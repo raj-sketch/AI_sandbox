@@ -25,4 +25,5 @@
     "noUncheckedSideEffectImports": true
   },
   "include": ["src"]
+  // We removed the "paths" alias to keep things simple
 }
